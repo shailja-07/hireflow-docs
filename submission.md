@@ -7,6 +7,10 @@
 https://github.com/shailja-07/hireflow-backend
 https://github.com/shailja-07/hireflow-frontend
 
+
+DOCS:
+https://github.com/shailja-07/hireflow-docs/
+
 - **Live application:** 
 https://hireflow-frontend-tau.vercel.app/
 
